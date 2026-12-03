@@ -1,15 +1,15 @@
 <!--
   Profile README for Moiz Hussain
   Before pushing, find & replace these three placeholders:
-    YOUR_GITHUB_USERNAME   YOUR_LINKEDIN_URL   YOUR_PORTFOLIO_URL
+    moizhussain23   YOUR_LINKEDIN_URL   YOUR_PORTFOLIO_URL
 -->
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Moiz Hussain - Generative AI & Backend Engineer" width="100%">
+  <img src="hero.svg" alt="Moiz Hussain - Generative AI & Backend Engineer" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/open-to-work.svg" alt="Open to work - Generative AI & Backend Engineer" width="100%">
+  <img src="open-to-work.svg" alt="Open to work - Generative AI & Backend Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -20,13 +20,13 @@
   <a href="mailto:mz5hus7@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-3fb950?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"></a>
   <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <img src="https://img.shields.io/badge/PUBLISHED-AIJFR_2026-8957e5?style=for-the-badge&labelColor=30363d" alt="Published in AIJFR 2026">
-  <img src="https://img.shields.io/badge/LEETCODE-100%2B_DSA-f89f1b?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 100+ DSA">
-  <img src="https://img.shields.io/badge/BEST_PAPER-ICASTM_2026-5b4638?style=for-the-badge" alt="Best Paper ICASTM 2026">
+  <img src="https://img.shields.io/badge/PAPERS-1-8957e5?style=for-the-badge&labelColor=30363d" alt="1 published paper">
+  <img src="https://img.shields.io/badge/LEETCODE-100%2B-f89f1b?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 100+ problems">
+  <img src="https://img.shields.io/badge/BEST_PAPER-5b4638?style=for-the-badge" alt="Best Paper">
 </p>
 
 <p align="center">
-  <img src="assets/wins.svg" alt="Best Research Paper, ICASTM 2026" width="100%">
+  <img src="wins.svg" alt="Best Research Paper, ICASTM 2026" width="100%">
 </p>
 
 <h2 align="center">💼 Why hire me</h2>
@@ -70,7 +70,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/YOUR_GITHUB_USERNAME/HireMind">HireMind</a> · AI interview platform</h3>
+      <h3><a href="https://github.com/moizhussain23/HireMind">HireMind</a> · AI interview platform</h3>
       <p>A conversational AI interviewer that reads the candidate's resume and conversation history, asks follow-ups, and scores answers.</p>
       <ul>
         <li>Gemini 2.0 Flash prompts with structured 0–100 scoring</li>
@@ -81,7 +81,7 @@
       <sub><code>TypeScript</code> <code>Node.js</code> <code>MongoDB</code> <code>Redis</code> <code>WebRTC</code> <code>Docker</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/YOUR_GITHUB_USERNAME/NexusLens">NexusLens</a> · AI deep packet inspector</h3>
+      <h3><a href="https://github.com/moizhussain23/NexusLens">NexusLens</a> · AI deep packet inspector</h3>
       <p>ML-based network traffic classification wired to a Go packet-capture engine and a live Next.js dashboard.</p>
       <ul>
         <li>RandomForest + XGBoost on 17 flow features, 5 traffic classes in under 100 ms per flow (ONNX)</li>
@@ -122,8 +122,8 @@
 <h2 align="center">📊 GitHub activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=58a6ff" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=moizhussain23&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=58a6ff" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moizhussain23&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950" alt="Top languages" height="165">
 </p>
 
 <p align="center">
