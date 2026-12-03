@@ -1,38 +1,131 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img src="dark_mode.svg" width="100%" />
-</picture>
+<!--
+  Profile README for Moiz Hussain
+  Before pushing, find & replace these three placeholders:
+    YOUR_GITHUB_USERNAME   YOUR_LINKEDIN_URL   YOUR_PORTFOLIO_URL
+-->
 
-# 💫 About Me:
-I am MERN Stack Web Developer.<br>I am capable of making scalable and efficient web application to solve realtime problems.<br>I am passionate about working apllication and problem solving.
-
-
-## 🌐 Connect with Me:
-
-<p align="left">
-  <a href="https://linkedin.com/in/MoizHussain" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:mz5hus7@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.facebook.com/share/1DPQAXtYLa/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://instagram.com/23._.moiz" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+<p align="center">
+  <img src="assets/hero.svg" alt="Moiz Hussain - Generative AI & Backend Engineer" width="100%">
 </p>
 
+<p align="center">
+  <img src="assets/open-to-work.svg" alt="Open to work - Generative AI & Backend Engineer" width="100%">
+</p>
 
-# 💻 Tech Stack:
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1200&color=3FB950&center=true&vCenter=true&width=720&height=40&lines=%F0%9F%93%84+1+peer-reviewed+paper+published+%C2%B7+AIJFR+2026;%F0%9F%8F%86+Best+Research+Paper+%C2%B7+ICASTM+2026;%F0%9F%8E%99%EF%B8%8F+500%2B+AI+interviews+run+on+HireMind" alt="Typing animation">
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="mailto:mz5hus7@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-3fb950?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"></a>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <img src="https://img.shields.io/badge/PUBLISHED-AIJFR_2026-8957e5?style=for-the-badge&labelColor=30363d" alt="Published in AIJFR 2026">
+  <img src="https://img.shields.io/badge/LEETCODE-100%2B_DSA-f89f1b?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 100+ DSA">
+  <img src="https://img.shields.io/badge/BEST_PAPER-ICASTM_2026-5b4638?style=for-the-badge" alt="Best Paper ICASTM 2026">
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=moizhussain23&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="assets/wins.svg" alt="Best Research Paper, ICASTM 2026" width="100%">
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h2 align="center">💼 Why hire me</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🤖 I ship LLM features to production</b><br>
+      Built a Gemini 2.0 Flash interviewer that writes context-aware questions and scores answers 0–100, with OCR + vision extraction and a 3-provider TTS fallback that removed TTS failures across 500+ sessions.
+    </td>
+    <td width="50%" valign="top">
+      <b>⚙️ My backends hold up under load</b><br>
+      Node.js / Express and FastAPI services handling 1K+ users and 3K+ API calls/day at Gradiante, and 15+ endpoints at 5K+ requests/day at Alpixn with zero cross-service failures.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🚀 Fast, repeatable deployments</b><br>
+      Docker, AWS EC2 / S3, Nginx and CI/CD. Cut deployment setup time by 40% and took one pipeline from 90+ minutes to under 20.
+    </td>
+    <td width="50%" valign="top">
+      <b>🎓 Research-grade rigor</b><br>
+      Peer-reviewed publication (AIJFR 2026), Best Research Paper at ICASTM 2026, and a top-5 department ranking across multiple semesters.
+    </td>
+  </tr>
+</table>
+
+<h2 align="center">🧰 Tech stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,go,fastapi,nodejs,express,react,nextjs,tailwind&theme=dark" alt="Languages and frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,aws,nginx,git,postman,linux&theme=dark" alt="Data and infrastructure">
+</p>
+
+<p align="center">
+  <sub><b>GenAI</b> Gemini 2.0 Flash · OpenAI · Prompt Engineering · Prompt Evaluation · Conversational AI · OCR · face-api.js &nbsp;|&nbsp; <b>ML</b> Scikit-learn · RandomForest · XGBoost · ONNX</sub>
+</p>
+
+<h2 align="center">🛠️ Featured projects</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/YOUR_GITHUB_USERNAME/HireMind">HireMind</a> · AI interview platform</h3>
+      <p>A conversational AI interviewer that reads the candidate's resume and conversation history, asks follow-ups, and scores answers.</p>
+      <ul>
+        <li>Gemini 2.0 Flash prompts with structured 0–100 scoring</li>
+        <li>Tesseract.js OCR + Gemini Vision for ID extraction, face-api.js liveness checks</li>
+        <li>WebRTC + Socket.IO video interviews, Monaco coding module (4 languages)</li>
+        <li>5 Dockerized microservices on AWS EC2 behind Nginx, 99%+ uptime</li>
+      </ul>
+      <sub><code>TypeScript</code> <code>Node.js</code> <code>MongoDB</code> <code>Redis</code> <code>WebRTC</code> <code>Docker</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/YOUR_GITHUB_USERNAME/NexusLens">NexusLens</a> · AI deep packet inspector</h3>
+      <p>ML-based network traffic classification wired to a Go packet-capture engine and a live Next.js dashboard.</p>
+      <ul>
+        <li>RandomForest + XGBoost on 17 flow features, 5 traffic classes in under 100 ms per flow (ONNX)</li>
+        <li>FastAPI inference service connected over Redis Streams with sub-second latency</li>
+        <li>Threat engine generates nftables / iptables rules at score 80, cutting manual work by 60%</li>
+        <li>6 services shipped with a single Docker Compose command</li>
+      </ul>
+      <sub><code>Python</code> <code>FastAPI</code> <code>Go</code> <code>PostgreSQL</code> <code>Next.js</code> <code>Docker Compose</code></sub>
+    </td>
+  </tr>
+</table>
+
+<h2 align="center">📍 Experience</h2>
+
+<table>
+  <tr>
+    <td><b>Full Stack Engineer</b> (Full-Time)<br><sub>Gradiante Creative Services</sub></td>
+    <td align="right"><sub>Oct 2026 – Present</sub></td>
+  </tr>
+  <tr>
+    <td><b>Full Stack Engineer Intern</b><br><sub>Gradiante Creative Services · REST APIs, JWT + RBAC, AWS EC2 / S3 + Docker, 25% faster page loads</sub></td>
+    <td align="right"><sub>Mar 2026 – Sep 2026</sub></td>
+  </tr>
+  <tr>
+    <td><b>Full Stack Developer Intern</b><br><sub>Alpixn Technology Private Limited · 15+ endpoints, 20+ production fixes, CI/CD 90+ min → under 20 min</sub></td>
+    <td align="right"><sub>Oct 2025 – Jan 2026</sub></td>
+  </tr>
+</table>
+
+<h2 align="center">🎓 Education & publications</h2>
+
+<p align="center">
+  <b>B.Tech, Computer Technology</b> · Rashtrasant Tukadoji Maharaj Nagpur University · 2026 · GPA 7.8/10<br>
+  <b>Published:</b> <i>The Integrated Digital Platform for Managing Patient Records (IDPMPR)</i>, AIJFR Vol. 7, Issue 2, 2026<br>
+  <b>Vice President, IETE:</b> led a 50+ member chapter and 5+ workshops for 100+ students
+</p>
+
+<h2 align="center">📊 GitHub activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=58a6ff" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950" alt="Top languages" height="165">
+</p>
+
+<p align="center">
+  <sub>Building LLM-powered products and the backends behind them. Say hi at <a href="mailto:mz5hus7@gmail.com">mz5hus7@gmail.com</a></sub>
+</p>
